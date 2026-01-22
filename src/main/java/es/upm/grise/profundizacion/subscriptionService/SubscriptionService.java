@@ -1,3 +1,7 @@
+//UNIVERSIDAD DE LAS FUERZAS ARMADAS - ESPE
+//César Luis Galarza Villalva
+//Sangolquí, 22th January, 2026
+
 package es.upm.grise.profundizacion.subscriptionService;
 
 import java.util.ArrayList;
