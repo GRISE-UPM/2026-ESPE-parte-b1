@@ -8,6 +8,7 @@ import es.upm.grise.profundizacion.exceptions.LocalUserDoesNotHaveNullEmailExcep
 import es.upm.grise.profundizacion.exceptions.NullUserException;
 
 public class SubscriptionServiceTest {
+	//Aqui se realizan los test a ejecutar
 	
 	@Test
 	public void smokeTest() {
